@@ -24,6 +24,30 @@
           "value": "若每个 \\(\\alpha>2\\) 都有反例，二阶就是玻色高斯态 Rényi 熵强次可加性成立区间的尖锐上端点。"
         }
       },
+      "review": {
+        "boundary_cases": "Order two is the nonnegative endpoint reviewed in Eq. (47) and infinite order is outside the real order binder. Symplectic eigenvalue one is included and contributes zero. For an empty outer party the four terms cancel, and for an empty conditioning party the expression becomes ordinary bosonic subadditivity.",
+        "correspondence": {
+          "conclusion": "For every eligible order the witness has negative conditional information, with AB and BC added and ABC and B subtracted. The finite mode count, covariance and partition may depend on the order.",
+          "correspondence": "For a physical reduced covariance V_X, its positive square root conjugates iΩ_X V_X to the Hermitian operator used by Lean. Each ±ν pair contributes exactly one copy of Eq. (14), and the final line implements Eq. (6) with strict negativity.",
+          "definitions": "Equations (8), (10), (11), (14) and (46) determine the symplectic form, the covariance condition, the symplectic spectrum, the entropy and the mode reductions. A half sum over the absolute eigenvalues of the Hermitian operator counts each symplectic eigenvalue with its multiplicity.",
+          "hypotheses": "Use finite real order greater than two and a finite real symmetric covariance satisfying the complex Hermitian inequality V minus i times the symplectic form positive semidefinite. The three parties are nonempty, disjoint and exhaustive in the chosen covariance.",
+          "reviewer": "site-review-yLoxBh1fevvzHWvkz0OSXhPY9bZKAdVchZp-uIXmSwY",
+          "scope": "This is the above-two bosonic half of the conjecture in Section IV.A. The numerical sample uses three and four modes and the target quantifies over all finite mode counts for the witness choice. The min-entropy transfer in Eq. (48) covers a sufficient tail depending on a particular state.",
+          "source_statement": "Section IV.A of arXiv:1810.07070v2, p. 5, conjectures violations for all orders above two after describing the Figure 1 scan. Equation (6) defines the quantity whose strict negativity expresses a violation."
+        },
+        "dependencies": "The frozen file imports Mathlib and uses finite matrices, complex Hermitian positivity, the continuous functional calculus square root, Hermitian eigenvalues and real logarithm and powers. The covariance interpretation uses Williamson's normal form and the Gaussian reduction and entropy formulas in the paper.",
+        "domains": "The order and entropy are real. Modes are indexed by Fin n and each mode has two real quadratures. The uncertainty matrix and the spectral calculation use the complex embedding. All four selected mode sets are finite.",
+        "evidence": {
+          "audit_sha256": "da5483e2a6fb410c45c09d571ce4bc796fa3c83909d9c3f40f7d13d6ef47052e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d129a49f64c1e292b19bb76d5e9afc39eefa4af0716458705f08b7de315fdd86"
+        },
+        "nonvacuity": "Every real order above two is eligible. For example n = 3 with singleton parties and identity covariance satisfies physicality and the partition requirements. Such a product covariance has zero conditional information, leaving strict negativity as the witness obligation.",
+        "preparer": "site-publication-020d502e8693deada1478e2f538f0355ee9abf5d",
+        "reviewer": "site-review-yLoxBh1fevvzHWvkz0OSXhPY9bZKAdVchZp-uIXmSwY",
+        "source_sha256": "93edef2deac224bfe33da3fe0dc2edf25378e3dd2f64ca13ff3f32e2a1e88a1e",
+        "target_digest": "d97f1e91594ffec725e39fd357797492be6c5ee02fd22f10340ce25b2193be1a"
+      },
       "source": {
         "authors": [
           "Giancarlo Camilo",
@@ -36,7 +60,7 @@
         "revision": "020d502e8693deada1478e2f538f0355ee9abf5d",
         "sha256": "93edef2deac224bfe33da3fe0dc2edf25378e3dd2f64ca13ff3f32e2a1e88a1e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d97f1e91594ffec725e39fd357797492be6c5ee02fd22f10340ce25b2193be1a"
     }
   }
