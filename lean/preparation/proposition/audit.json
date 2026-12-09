@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Restriction to all modes preserves the matrix up to reindexing, and restriction to the empty mode set has dimension zero. Every reduction used by this target contains a nonempty party.",
+      "clause": "principal-mode-reductions",
+      "conclusion": "The selected entries are the covariance and symplectic form of the reduced mode system. This is the block deletion described after Eq. (46).",
+      "definitions": "The index subtype retains both second-coordinate quadratures exactly when the first-coordinate mode belongs to X. The submatrix uses the same inclusion for rows and columns.",
+      "dependencies": "Principal restriction preserves real symmetry and complex Hermitian positive semidefiniteness. The two quadratures of a mode are always retained together.",
+      "hypotheses": "The covariance and symplectic form have the same ambient quadrature index, so the chosen mode set defines compatible principal restrictions of both matrices.",
+      "nonvacuity": "With three modes and three singleton parties, the four restrictions have respectively four, four, six and two quadrature indices.",
+      "quantifiers": "The restriction applies to each finite mode set X in a fixed n-mode ambient covariance, including all four sets used by the conclusion.",
+      "scope_and_credit": "Camilo, Landi and Eliëns describe Gaussian principal-block reductions immediately after Eq. (46). The target implements their construction in finite covariance coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A one-mode restriction gives one standard block. The ambient witness needs at least three modes by the nonempty partition requirements.",
+      "clause": "symplectic-form",
+      "conclusion": "The entries give the direct sum of n copies of the stated two-by-two symplectic block, with zero entries between distinct modes.",
+      "definitions": "Within a mode the difference of the quadrature indices is zero on the diagonal, plus one at row zero and column one, and minus one at row one and column zero.",
+      "dependencies": "Equation (8) gives the dimensionless normalization and ordering. Multiplication of the real skew form by the imaginary unit gives a Hermitian matrix.",
+      "hypotheses": "Both indices range over a mode in Fin n and a quadrature in Fin 2. The displayed form uses the (q,p) ordering of Eq. (8).",
+      "nonvacuity": "For n = 3 the three diagonal symplectic blocks are present and each has square minus the two-dimensional identity.",
+      "quantifiers": "The function assigns a real bilinear-form entry to each pair of quadrature indices for every finite natural mode count.",
+      "scope_and_credit": "The normalization follows the bosonic commutation matrix of Camilo, Landi and Eliëns. Their fermionic covariance conventions belong to a separate problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive semidefinite inequality permits a zero eigenvalue of the uncertainty matrix, corresponding to symplectic eigenvalue one. It still yields positive definiteness of the covariance itself.",
+      "clause": "physical-covariance",
+      "conclusion": "The two conjuncts impose precisely real symmetry and the bosonic uncertainty condition, which also descends to each principal reduction.",
+      "definitions": "Lean embeds the real covariance and the real symplectic form into complex matrices and subtracts the imaginary multiple of the form before testing positive semidefiniteness.",
+      "dependencies": "For real vectors the skew term vanishes, giving real positive semidefiniteness of V. A real vector in its kernel would also be in the kernel of the Hermitian uncertainty matrix and hence of the invertible symplectic form.",
+      "hypotheses": "The matrix has two quadratures per mode, real entries and real symmetry. Equation (10) uses the negative imaginary sign and the same factor convention as Eq. (9).",
+      "nonvacuity": "The identity covariance satisfies the condition since each Hermitian block of I minus iΩ has eigenvalues zero and two.",
+      "quantifiers": "The physical predicate checks the existentially chosen covariance for the chosen n. The matrix inequality imposes positivity of the Hermitian quadratic form on all complex test vectors.",
+      "scope_and_credit": "The uncertainty condition is Eq. (10) of the original paper. The separate fixed TrureTuring theorem uses the conjugate sign, equivalent for real covariances.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At ν = 1 the two powers give one and zero and the entropy is zero. The singular entropy order α = 1 lies outside the target.",
+      "clause": "single-mode-entropy",
+      "conclusion": "Each term agrees with the bosonic entropy summand in Eq. (14), including the sign of the difference and the normalization by α − 1.",
+      "definitions": "The real natural logarithm applies to the difference of the two real powers, with bases (ν + 1)/2 and (ν − 1)/2. The whole logarithm is divided by α − 1.",
+      "dependencies": "The frozen target uses real exponentiation and Real.log. The lower bound on the symplectic spectrum follows from Eq. (10) in Williamson coordinates.",
+      "hypotheses": "The uses in the target have α > 2 and ν ≥ 1 by physicality. Hence the bases are nonnegative, the logarithm argument is positive and α − 1 is positive.",
+      "nonvacuity": "Thermal product covariance with ν = 2 supplies a physical example for which the scalar formula has a positive argument and a positive entropy.",
+      "quantifiers": "This scalar summand is evaluated at the selected real order and at each nonnegative symplectic eigenvalue counted in the reduced covariance.",
+      "scope_and_credit": "The single-mode formula is the bosonic contribution in Eq. (14) of Camilo, Landi and Eliëns at finite orders above two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated eigenvalues remain repeated in the sum, and a pair with absolute value one contributes zero. The totalized zero branch is unreachable for the physical reductions in the target.",
+      "clause": "reduced-gaussian-entropy",
+      "conclusion": "The product is similar to iΩ_X V_X and realizes the paired spectrum of Eq. (11). Taking absolute values and multiplying by one half recovers the sum over positive symplectic eigenvalues in Eq. (14).",
+      "definitions": "The square root is the positive Hermitian square root. Its product on both sides of iΩ_X defines the Hermitian matrix whose absolute eigenvalues enter the half sum.",
+      "dependencies": "The spectral correspondence uses Williamson normal form, inversion of the positive square root and Hermitian eigenvalues. Lean uses the complex matrix continuous functional calculus and finite sums.",
+      "hypotheses": "The physical principal block V_X is positive definite and iΩ_X is Hermitian. The square root is invertible and the product belongs to the Hermitian branch.",
+      "nonvacuity": "The identity covariance of one mode yields eigenvalues plus and minus one. The half sum counts this as one symplectic eigenvalue with zero entropy.",
+      "quantifiers": "The entropy of each selected reduction sums over the full finite quadrature index, so each eigenvalue occurs according to its multiplicity.",
+      "scope_and_credit": "The source computes entropy from the positive symplectic spectrum. The covariance reformulation uses both signs to implement the same multiplicity convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The domain excludes order two and infinite order. Empty outer parties give zero conditional information and an empty middle party reduces to the nonnegative bosonic subadditivity of Section III.A.",
+      "clause": "orders-and-partition",
+      "conclusion": "At each eligible order the assertion requires one physical tripartite witness for the displayed strict inequality.",
+      "definitions": "The three Finsets must be nonempty, pairwise disjoint and cover all modes. The covariance is on the corresponding finite tripartite system.",
+      "dependencies": "If a witness is presented inside a larger covariance, restricting to the union of its three parties preserves physicality and all four reduced entropies. Nonempty parties are consistent with the original tripartite setting.",
+      "hypotheses": "The order condition is strict and the covariance must satisfy bosonic physicality. The numerical sampling dimensions in Section IV.A do not restrict the witness dimension.",
+      "nonvacuity": "Three distinct singleton sets cover the modes when n = 3. Together with the identity covariance they satisfy all antecedent and witness domain conditions, leaving the requested strict inequality to be proved.",
+      "quantifiers": "The universal real order comes before the existential finite mode count, covariance and three sets. Each witness can therefore depend on the order.",
+      "scope_and_credit": "The positive existence claim is the above-two part of the conjecture following Eq. (47), supported numerically by Camilo, Landi and Eliëns. The low-order validity claim has its own registration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero difference is equality and fails the strict inequality. On a globally pure tripartite Gaussian state the complementary reductions have equal entropy and the expression reduces to bosonic subadditivity.",
+      "clause": "negative-conditional-mutual-information",
+      "conclusion": "Adding AB and BC and subtracting ABC and B gives the paper's conditional mutual information. Strict negativity is the asserted strong subadditivity violation.",
+      "definitions": "The local function S evaluates the Rényi entropy of each principal covariance block together with the corresponding restricted symplectic form.",
+      "dependencies": "Equation (6) gives the term order and signs. Equations (14) and (46) express each reduced-state entropy in the finite-mode covariance representation.",
+      "hypotheses": "The physical covariance and partition conditions apply to all four blocks. The block B is the conditioning system in the notation of Eq. (6).",
+      "nonvacuity": "A product covariance makes the four entropy contributions cancel, so existence of a physical covariance alone does not imply the requested strict violation.",
+      "quantifiers": "The four terms use the same order, covariance and chosen partition within each existential witness for the universally quantified real order.",
+      "scope_and_credit": "Figure 1 supplies numerical evidence for finite orders above two. Equation (48) supplies sufficient large-order violations from a fixed min-entropy witness with a state-dependent threshold.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d129a49f64c1e292b19bb76d5e9afc39eefa4af0716458705f08b7de315fdd86",
+  "repository": "lean4human/L4H-20261209-182352-7696-CamiloLandiEliensBosonicGaussianRenyiSSAViolationAboveTwo",
+  "reviewer_operation": "site-review-yLoxBh1fevvzHWvkz0OSXhPY9bZKAdVchZp-uIXmSwY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript carries the finite real order quantifier, physical covariance, mode reductions, entropy formulas, nonempty tripartition and negative four-term obligation from arXiv:1810.07070v2, pp. 2–5. Each portion has a verbatim manuscript and Lean anchor. The tripartite covariance covers the three parties, and extra ambient modes can first be traced out because principal restriction preserves physicality and all four reductions. Eq. (6) fixes the order and signs of the terms. The conjecture paragraph following Eq. (47) and Figure 1 support the every-order quantifier. Eq. (48) contributes a state-dependent sufficient threshold and leaves the full conjecture open in the supplied source.",
+  "source_digest": "93edef2deac224bfe33da3fe0dc2edf25378e3dd2f64ca13ff3f32e2a1e88a1e",
+  "target_id": "proposition"
+}
