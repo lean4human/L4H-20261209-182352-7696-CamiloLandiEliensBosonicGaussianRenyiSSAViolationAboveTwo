@@ -9,5 +9,35 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-182352-7696-CamiloLandiEliensBosonicGaussianRenyiSSAViolationAboveTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a set of modes \\(X\\), let \\(V_X\\) and \\(\\Omega_X\\) be the principal submatrices of \\(V\\) and \\(\\Omega\\) retaining both quadratures of each mode in \\(X\\). Define\n\n$$\ns_\\alpha(\\nu)=\\frac{\\log\\!\\left[\\left(\\frac{\\nu+1}{2}\\right)^\\alpha-\\left(\\frac{\\nu-1}{2}\\right)^\\alpha\\right]}{\\alpha-1},\n\\qquad\nS_\\alpha(V_X)=\\frac12\\sum_{\\lambda\\in\\operatorname{spec}(V_X^{1/2}(i\\Omega_X)V_X^{1/2})}s_\\alpha(|\\lambda|).\n$$\n\nUse the natural logarithm and count eigenvalues with multiplicity. For every finite real Rényi order \\(\\alpha>2\\), does there exist a finite number of modes \\(n\\), a physical covariance \\(V\\), and a partition of its modes into three nonempty subsystems \\(A,B,C\\) such that\n\n$$\nI_\\alpha(A:C\\mid B)=S_\\alpha(V_{A\\cup B})+S_\\alpha(V_{B\\cup C})-S_\\alpha(V_{A\\cup B\\cup C})-S_\\alpha(V_B)<0.\n$$",
+          "title": "Strong subadditivity violations for bosonic Gaussian Rényi entropy at every order α > 2",
+          "value": "A counterexample at each order \\(\\alpha>2\\) would make two the sharp upper endpoint of the bosonic Gaussian strong-subadditivity range."
+        },
+        "zh": {
+          "statement": "对模集合 \\(X\\)，同时保留其中每个模的两个正交分量，得到 \\(V\\) 和 \\(\\Omega\\) 的主子矩阵 \\(V_X\\) 和 \\(\\Omega_X\\)。定义\n\n$$\ns_\\alpha(\\nu)=\\frac{\\log\\!\\left[\\left(\\frac{\\nu+1}{2}\\right)^\\alpha-\\left(\\frac{\\nu-1}{2}\\right)^\\alpha\\right]}{\\alpha-1},\n\\qquad\nS_\\alpha(V_X)=\\frac12\\sum_{\\lambda\\in\\operatorname{spec}(V_X^{1/2}(i\\Omega_X)V_X^{1/2})}s_\\alpha(|\\lambda|).\n$$\n\n取自然对数，特征值按重数计入。对每个有限的实 Rényi 阶数 \\(\\alpha>2\\)，是否存在有限模数 \\(n\\)、物理协方差矩阵 \\(V\\)，以及将全部模分为三个非空子系统 \\(A,B,C\\) 的一个三分划，使得\n\n$$\nI_\\alpha(A:C\\mid B)=S_\\alpha(V_{A\\cup B})+S_\\alpha(V_{B\\cup C})-S_\\alpha(V_{A\\cup B\\cup C})-S_\\alpha(V_B)<0.\n$$",
+          "title": "对每个 α > 2，玻色高斯态 Rényi 熵的强次可加性是否都有违例",
+          "value": "若每个 \\(\\alpha>2\\) 都有反例，二阶就是玻色高斯态 Rényi 熵强次可加性成立区间的尖锐上端点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Giancarlo Camilo",
+          "Gabriel T. Landi",
+          "Sebas Eliëns"
+        ],
+        "locator": "§ IV.A, p. 5, paragraph after Eq. (47) discussing Fig. 1, the claim of violations for every α > 2. See Fig. 1 on p. 6.",
+        "path": "README.md",
+        "prior_credit": "Camilo, Landi and Eliëns report numerical violations in § IV.A and Fig. 1. Their Eq. (48) gives a sufficient order threshold depending on a state that violates the min-entropy inequality. They credit Adesso, Girolami and Serafini in reference [45] for strong subadditivity at order two, reviewed in Eq. (47).",
+        "revision": "020d502e8693deada1478e2f538f0355ee9abf5d",
+        "sha256": "93edef2deac224bfe33da3fe0dc2edf25378e3dd2f64ca13ff3f32e2a1e88a1e"
+      },
+      "state": "preparing",
+      "target_digest": "d97f1e91594ffec725e39fd357797492be6c5ee02fd22f10340ce25b2193be1a"
+    }
+  }
 }
